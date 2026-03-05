@@ -123,7 +123,7 @@ public class TestSecurity_WithOAuth2_asOAuth2User {
 
 				.expectBody(Map.class)
 				.value(body -> {
-					Assertions.assertThat(body).containsEntry("login", 200).hasSize(1);
+					Assertions.assertThat(body).containsEntry("sub", "user").hasSize(1);
 				});
 	}
 }

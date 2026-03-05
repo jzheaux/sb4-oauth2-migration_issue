@@ -41,16 +41,9 @@
 
 		<dependency>
 			<groupId>org.springframework.boot</groupId>
-			<artifactId>spring-boot-webtestclient</artifactId>
-		</dependency>
-
-		<dependency>
-			<!-- @WithMockUser -->
-			<groupId>org.springframework.security</groupId>
-			<artifactId>spring-security-test</artifactId>
+			<artifactId>spring-boot-starter-security-test</artifactId>
 			<scope>test</scope>
 		</dependency>
-
 		<dependency>
 			<!-- @WebFluxTest-->
 		    <groupId>org.springframework.boot</groupId>
